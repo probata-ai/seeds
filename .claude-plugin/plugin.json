@@ -1,0 +1,11 @@
+{
+  "name": "probata-seeds",
+  "description": "Curated and reviewed Claude agent seeds for indie operators: a safe-by-construction prompt-injection scanner, a cofounder-agent builder, and a business-context builder. Every seed is security-scanned before publication, and ships with prevent/detect/respond guides.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Probata"
+  },
+  "homepage": "https://probata.dev",
+  "repository": "https://github.com/probata-ai/seeds",
+  "license": "MIT"
+}
